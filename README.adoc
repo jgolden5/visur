@@ -1,4 +1,4 @@
-= Visur
+# Visur
 
 VI Surpassed => Visur
 
@@ -19,7 +19,7 @@ This application was generated using http://start.vertx.io
 2. **Modes and Submodes**: Modes encapsulate commands; submodes allow temporary command changes. Supported modes:
    - **Navigate (Normal)**: General navigation commands.
    - **Insert**: For typing input.
-   - **Replace**: Replaces existing text. 
+   - **Replace**: Replaces existing text.
    - Submodes include commands like `quantumStart`, `searchForward`, and `changeScope`, allowing for granular control during editing.
 
 3. **Words**: Parts of **VisurCommand** strings categorized into:
@@ -36,7 +36,7 @@ This application was generated using http://start.vertx.io
 
 7. **Deletion**: Deletes text within the cursor selection for all quantums, enhancing text editing capabilities.
 
-8. **Typing**: Full support for user input anywhere in the document, allowing smooth text addition. `i` and `a` move to beginning and end quantum before insertion, respectively
+8. **Insertion**: Full support for user input anywhere in the document, allowing smooth text addition. `i` and `a` move to beginning and end quantum before insertion, respectively
 
 9. **Spans 0-1**: Indicates how many quantums the cursor occupies. A span of 0 collapses the cursor into a thin line, akin to insert mode in Vim.
 
